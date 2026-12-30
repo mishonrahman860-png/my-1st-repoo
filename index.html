@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4f46e5" />
+    <title>NFC Share</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <span class="badge">NFC Share</span>
+      <h1>ট্যাগ পড়ুন বা লিখুন</h1>
+
+      <label for="nfc-content">শেয়ার করার তথ্য</label>
+      <input id="nfc-content" type="url" value="https://example.com" />
+
+      <div class="actions">
+        <button id="scan">ট্যাগ পড়ুন</button>
+        <button id="write" class="secondary">ট্যাগ লিখুন</button>
+      </div>
+
+      <p id="status" role="status" aria-live="polite">
+        Android Chrome থেকে NFC ব্যবহার করা যাবে।
+      </p>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
